@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vexiam | Ana Sayfa</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap');
+        body { background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: white; font-family: 'Poppins', sans-serif; text-align: center; margin: 0; padding: 20px; min-height: 100vh; }
+        .card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(15px); padding: 30px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); display: inline-block; max-width: 350px; width: 100%; margin-top: 20px; }
+        .avatar { width: 120px; height: 120px; border-radius: 50%; border: 4px solid #00bcd4; margin-bottom: 20px; object-fit: cover; }
+        h1 { margin: 10px 0; letter-spacing: 2px; }
+        .btn { display: block; margin: 15px auto; padding: 12px; width: 80%; background: #00bcd4; border: none; border-radius: 30px; color: #121212; font-weight: 600; text-decoration: none; transition: 0.3s; }
+        .btn:hover { background: #fff; transform: scale(1.05); }
+        .game-box { margin-top: 30px; padding: 15px; border-top: 1px solid #444; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="https://avatars.githubusercontent.com/u/10000000" class="avatar" alt="Profil">
+        <h1>Vexiam</h1>
+        <p>Geliştirici & İçerik Üretici</p>
+        
+        <a href="https://t.me/Vexxxias" class="btn" target="_blank">Telegram Profilim</a>
+        <a href="https://t.me/siyarim_ez" class="btn" target="_blank" style="background: #333; color: white;">Telegram Kanalım</a>
+
+        <div class="game-box">
+            <p>Skor: <span id="skor">0</span></p>
+            <button onclick="puanArttir()" style="padding: 10px 20px; cursor: pointer; border-radius: 10px; background: #ff9800; border: none; color: white; font-weight: bold;">🎮 Tıkla!</button>
+        </div>
+    </div>
+    <script>
+        let skor = 0;
+        function puanArttir() { skor++; document.getElementById("skor").innerText = skor; }
+    </script>
+</body>
+</html>
